@@ -1,28 +1,13 @@
-# Dhanvantari College of Pharmacy — Website
+# Dhanvantari College of Pharmacy — Preview Website
 
-Responsive animated website built with HTML, CSS, JavaScript and Vite. Includes optional Three.js 3D molecule, scroll reveals, responsive navigation, course cards, supplied campus video and Independence Day photo gallery.
+Responsive premium college website with the supplied official DP Foundation logo, campus-tour video, Independence Day gallery, programme information, leadership names, contact details and Instagram link.
 
-## Run locally
-1. Install Node.js (LTS recommended).
-2. Extract this ZIP and open the project folder in a terminal.
-3. Run `npm install` then `npm run start`.
-4. Open the local URL printed by Vite (normally http://localhost:5173).
+## GitHub Pages preview
+Upload the project contents to `dhanvantari-college-preview`. Configure GitHub Actions to run `node build.mjs` and publish `dist/`. Do not add a `CNAME` file to this preview repository; this ZIP intentionally excludes it so the live custom domain remains untouched.
 
-## Production build
-Run `npm run build`. The production site is generated in `dist/`.
+Asset paths are relative (`./src/...` and `./assets/...`) so the site works under the GitHub repository subpath.
 
-## GitHub Pages
-For the custom domain `dhanvantaripharmacy.com`, keep Vite base `/` and publish the contents of `dist/` using GitHub Pages or a GitHub Actions Pages workflow. `public/CNAME` is included. If publishing to a repository subpath instead, set the Vite `base` accordingly.
+## Local run / build
+Requires Node.js 18+. Run `npm run start` to preview locally or `npm run build` to generate `dist/`. No `npm install` is needed.
 
-## Update the site
-- `public/assets/campus-tour.mp4`: replace the campus video.
-- `public/assets/independence-group.jpg`, `flag-hoisting.jpg`, `flag-ceremony.jpg`: replace or add college event photographs.
-- `index.html`: edit content, course names and contact details.
-- `src/style.css`: update theme and responsive layout.
-- `src/main.js`: navigation, reveal effects and Three.js 3D sculpture.
-
-## Before going live
-Confirm course approvals, eligibility, intake, fees, accreditation, faculty details and official address with the college. Phone numbers, email and address currently shown were read from the supplied video end card and should be verified. The Three.js effect loads from a CDN; the website content remains available if the CDN is blocked.
-
-## No dependency installation required
-This project uses Node.js built-in modules only. You can run `npm run start` directly after extracting the ZIP; no `npm install` is needed. Node.js 18+ is recommended.
+Before publishing to the main domain, verify course approvals, eligibility, admissions information, email, phone numbers, address and leadership titles with the college. Add `CNAME` containing `dhanvantaripharmacy.com` only when intentionally deploying to the main domain.
